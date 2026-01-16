@@ -1,0 +1,5 @@
+{
+  "name": "Smart Quiz Assistant",
+  "description": "A professional quiz application that parses custom text files, randomizes questions and options, and provides a sleek, responsive interface for mobile and desktop users.",
+  "requestFramePermissions": []
+}
